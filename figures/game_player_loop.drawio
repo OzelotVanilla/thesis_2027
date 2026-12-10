@@ -1,0 +1,42 @@
+<mxfile host="65bd71144e" scale="4" border="0">
+    <diagram id="Wyml55_9Z_jkVbdW7pye" name="Page-1">
+        <mxGraphModel dx="874" dy="394" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-6" edge="1" parent="1" source="SA8DZJumN7GlekZYdXM8-1" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="SA8DZJumN7GlekZYdXM8-2">
+                    <mxGeometry relative="1" x="0.4688" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="300" y="180"/>
+                            <mxPoint x="60" y="180"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-7" connectable="0" parent="SA8DZJumN7GlekZYdXM8-6" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Feedback (Game&#39;s Stimuli)" vertex="1">
+                    <mxGeometry relative="1" x="0.1938" y="-3" as="geometry">
+                        <mxPoint x="31" as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Game" vertex="1">
+                    <mxGeometry height="60" width="120" x="240" y="80" as="geometry"/>
+                </mxCell>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-3" edge="1" parent="1" source="SA8DZJumN7GlekZYdXM8-2" style="edgeStyle=orthogonalEdgeStyle;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="SA8DZJumN7GlekZYdXM8-1">
+                    <mxGeometry relative="1" x="0.2938" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="60" y="40"/>
+                            <mxPoint x="300" y="40"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-5" connectable="0" parent="SA8DZJumN7GlekZYdXM8-3" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];inheritText=1;" value="Input (Player&#39;s Action)" vertex="1">
+                    <mxGeometry relative="1" y="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SA8DZJumN7GlekZYdXM8-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Player" vertex="1">
+                    <mxGeometry height="60" width="120" y="80" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
