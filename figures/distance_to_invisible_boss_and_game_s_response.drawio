@@ -1,0 +1,72 @@
+<mxfile host="65bd71144e" scale="4" border="0">
+    <diagram id="0g6Xe4pae9d1tfQOua4H" name="Page-1">
+        <mxGraphModel dx="817" dy="712" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-26" edge="1" parent="1" source="vs2tCqgHPZO062gJYcvc-20" style="edgeStyle=none;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;endArrow=none;endFill=0;dashed=1;dashPattern=1 4;">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="20" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-20" parent="1" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;aspect=fixed;fillColor=none;" value="Boss" vertex="1">
+                    <mxGeometry height="40" width="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-21" edge="1" parent="1" style="endArrow=classic;html=1;" value="">
+                    <mxGeometry height="50" relative="1" width="50" as="geometry">
+                        <mxPoint x="20" y="220" as="sourcePoint"/>
+                        <mxPoint x="430" y="220" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-24" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF4F4;strokeColor=none;" value="Record" vertex="1">
+                    <mxGeometry height="40" width="120" x="50" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-25" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FCFE;strokeColor=none;" value="Tweaking BGM" vertex="1">
+                    <mxGeometry height="40" width="120" x="50" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-27" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#FCFCFB;align=center;verticalAlign=middle;rounded=0;" value="Battery Drain Fast" vertex="1">
+                    <mxGeometry height="40" width="120" x="50" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-29" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FEF4F4;strokeColor=none;" value="Record" vertex="1">
+                    <mxGeometry height="40" width="120" x="170" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-30" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAF4FC;strokeColor=none;" value="BGM" vertex="1">
+                    <mxGeometry height="40" width="120" x="170" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-32" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;" value="Paused" vertex="1">
+                    <mxGeometry height="40" width="120" x="290" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-33" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#F7FCFE;strokeColor=none;" value="Low Loudness BGM" vertex="1">
+                    <mxGeometry height="40" width="120" x="290" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-35" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;align=left;" value="&amp;nbsp; Recording Behaviour" vertex="1">
+                    <mxGeometry height="40" width="160" x="430" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-36" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;align=left;" value="&amp;nbsp; BGM Playback Behaviour" vertex="1">
+                    <mxGeometry height="40" width="160" x="430" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-37" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;strokeColor=none;align=left;" value="&amp;nbsp; Players&#39; Status Change" vertex="1">
+                    <mxGeometry height="40" width="160" x="430" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-38" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#F3F3F2;align=center;verticalAlign=middle;rounded=0;" value="Nothing" vertex="1">
+                    <mxGeometry height="40" width="120" x="170" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=#F3F3F2;align=center;verticalAlign=middle;rounded=0;" value="Nothing" vertex="1">
+                    <mxGeometry height="40" width="120" x="290" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-23" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;align=left;verticalAlign=top;" value="&amp;nbsp; Dangerous Area" vertex="1">
+                    <mxGeometry height="240" width="120" x="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;align=left;verticalAlign=top;" value="&amp;nbsp; Recording Area" vertex="1">
+                    <mxGeometry height="240" width="120" x="170" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-31" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;dashPattern=8 8;align=left;verticalAlign=top;" value="&amp;nbsp; Far Area" vertex="1">
+                    <mxGeometry height="240" width="120" x="290" as="geometry"/>
+                </mxCell>
+                <mxCell id="vs2tCqgHPZO062gJYcvc-40" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 11px; text-wrap-mode: nowrap;&quot;&gt;&amp;nbsp; Distance between Player and Boss&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="40" width="180" x="430" y="200" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
