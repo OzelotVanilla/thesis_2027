@@ -1,0 +1,43 @@
+<mxfile host="65bd71144e" scale="4" border="0">
+    <diagram id="v1YOcSfsTYTyJzwHrBFI" name="Page-1">
+        <mxGraphModel dx="780" dy="680" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-10" edge="1" parent="1" source="B3LlFwfxW2s-CSg72qmt-3" style="edgeStyle=none;html=1;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.25;entryDx=0;entryDy=0;" target="B3LlFwfxW2s-CSg72qmt-5">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-11" edge="1" parent="1" source="B3LlFwfxW2s-CSg72qmt-5" style="edgeStyle=none;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" target="B3LlFwfxW2s-CSg72qmt-3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-12" connectable="0" parent="1" style="group" value="" vertex="1">
+                    <mxGeometry height="220" width="200" x="260" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-6" parent="B3LlFwfxW2s-CSg72qmt-12" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FAFBFD;strokeColor=#E9E6EF;align=left;verticalAlign=top;fontColor=light-dark(#606060,var(--ge-light-color, #ffffff));" value="&lt;b style=&quot;font-size: 14px; background-color: transparent;&quot;&gt;Entertaining Sound&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Suppressed Loudness, with Muffled Effect&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="50" width="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-7" parent="B3LlFwfxW2s-CSg72qmt-12" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFEECE;strokeColor=#EFCD9A;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 14px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Functional&amp;nbsp; Sound&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;Relatively Enhaced,&lt;br&gt;compared to Entertaining Sound&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="170" width="200" y="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-5" parent="B3LlFwfxW2s-CSg72qmt-12" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;verticalAlign=bottom;labelPosition=center;verticalLabelPosition=top;align=center;labelPerimeter=1;dashPattern=8 8;" value="Listening Mode" vertex="1">
+                    <mxGeometry height="220" width="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Player-Controlled Switch" vertex="1">
+                    <mxGeometry height="30" width="200" x="140" y="260" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-16" connectable="0" parent="1" style="group" value="" vertex="1">
+                    <mxGeometry height="220" width="200" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-2" parent="B3LlFwfxW2s-CSg72qmt-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFEECE;strokeColor=#EFCD9A;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 14px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Functional&amp;nbsp; Sound&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;e.g., sounds navigation&lt;br&gt;or cues for exploration&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="100" width="200" y="120" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-1" parent="B3LlFwfxW2s-CSg72qmt-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#EAEDF7;strokeColor=#A69ABD;align=left;verticalAlign=top;" value="&lt;b style=&quot;font-size: 14px; background-color: transparent; color: light-dark(#000000, var(--ge-light-color, #ffffff));&quot;&gt;Entertaining Sound&lt;/b&gt;&lt;div&gt;&lt;span style=&quot;font-size: 10px;&quot;&gt;e.g., sounds from environment, movement,&lt;br&gt;or those who made the mood&lt;/span&gt;&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="120" width="200" as="geometry"/>
+                </mxCell>
+                <mxCell id="B3LlFwfxW2s-CSg72qmt-3" parent="B3LlFwfxW2s-CSg72qmt-16" style="rounded=0;whiteSpace=wrap;html=1;fillColor=none;dashed=1;verticalAlign=bottom;align=center;labelPosition=center;verticalLabelPosition=top;labelPerimeter=1;dashPattern=8 8;" value="Normal Mode" vertex="1">
+                    <mxGeometry height="220" width="200" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
